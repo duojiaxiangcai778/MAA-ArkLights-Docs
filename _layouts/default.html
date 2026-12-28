@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<style>
+:root{--blue:#14549e;--text:#162b44;--line:#d9e3ee;--bg:#f5f8fc;--paper:white;--muted:#48627c;--edge:#e7eff9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}header{height:64px;background:#113b70;color:white}header div{display:flex;justify-content:space-between;align-items:center;max-width:1160px;height:100%;margin:auto;padding:0 24px}header b{letter-spacing:.08em}header a{color:#ecf5ff;font-size:14px}main{display:grid;grid-template-columns:185px minmax(0,1fr);gap:30px;max-width:1160px;margin:35px auto;padding:0 24px}aside{position:sticky;top:26px;align-self:start;font-size:15px}aside a{display:block;border-left:2px solid var(--line);padding:6px 16px;color:var(--muted);text-decoration:none}aside a:hover{border-color:var(--blue);color:var(--blue)}article{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,4vw,52px);box-shadow:0 5px 18px #193f6d08}h1,h2,h3{line-height:1.4}h1{font-size:clamp(27px,4vw,35px);margin:0 0 16px}h2{font-size:23px;margin:42px 0 14px;padding-top:24px;border-top:1px solid var(--line)}h3{font-size:18px;margin:24px 0 8px}a{color:var(--blue);text-underline-offset:3px;scroll-margin-top:12px}p{margin:10px 0}li{margin:7px 0}ul,ol{padding-left:1.4em}strong{font-weight:650}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.65}th,td{padding:11px 12px;text-align:left;border:1px solid var(--line);vertical-align:top}th{background:var(--edge)}td:first-child{width:31%;font-weight:550}code{font-size:.92em;overflow-wrap:anywhere;background:var(--edge);border-radius:4px;padding:.15em .28em}pre{overflow-x:auto;background:var(--edge);padding:14px;border-radius:8px}pre code{padding:0}article>p:nth-of-type(2){display:none}@media(max-width:840px){main{display:block;padding:0 10px;margin:14px auto}aside{display:none}article>p:nth-of-type(2){display:block}article{padding:22px 17px}th,td{padding:8px 6px;font-size:14px}body{font-size:15px}}@media(prefers-color-scheme:dark){:root{--blue:#98c7ff;--text:#deebff;--line:#354963;--bg:#101b28;--paper:#18283a;--muted:#b5c8dd;--edge:#223951}}
+</style>
+</head>
+<body>
+<header><div><b>方舟速通</b><a href="https://github.com/duojiaxiangcai778/MAA-ArkLights-Docs">在 GitHub 阅读 ↗</a></div></header>
+<main><aside aria-label="章节导航"><a href="#start">快速开始</a><a href="#device">权限与设备</a><a href="#controls">运行控制</a><a href="#finish">结束与恢复</a><a href="#tasks">任务范围</a><a href="#updates">资源更新</a><a href="#faq">常见问题</a><a href="#agent">本地助手</a></aside>
+<article>{{ content }}</article></main>
+</body></html>
